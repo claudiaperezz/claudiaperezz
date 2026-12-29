@@ -1,8 +1,8 @@
 <a href="https://claudiaperezz.github.io"><img src="images/banner.png" alt="Claudia Pérez Cuadra, with a 3D loss surface and three optimisers" width="100%"></a>
 
-I study Mathematical Engineering and Artificial Intelligence at Comillas ICAI in Madrid, and I am spending this year at Boston University. I like building models and turning them into something people can use.
+Final-year student of **Mathematical Engineering and Artificial Intelligence** at Comillas ICAI, currently on exchange at Boston University. As an AI Engineer Intern at Aptitude Global, I developed a **generative AI** solution for contract analysis. My projects cover **language models, computer vision, data engineering** and software.
 
-**[Visit my website](https://claudiaperezz.github.io)** · **[LinkedIn](https://www.linkedin.com/in/claudia-perez-cuadra-108835383)**
+**[Visit my website](https://claudiaperezz.github.io)** · **[Download my CV](https://claudiaperezz.github.io/assets/Claudia_Perez_Cuadra_CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/claudia-perez-cuadra-108835383)**
 
 ## Projects
 
